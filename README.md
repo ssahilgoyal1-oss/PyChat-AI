@@ -35,8 +35,11 @@ Conversations are stored locally using SQLite, allowing users to revisit and man
 | python-dotenv     | Environment variable management |
 
 ---
+## Application Screenshot
 
-## 📁 Project Structure
+![PyChat AI Interface](images/pychat-ai-screenshot.png)
+
+## 📁 Project Structure 
 
 ```text
 PyChat-AI/
